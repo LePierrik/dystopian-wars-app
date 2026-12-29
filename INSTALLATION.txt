@@ -1,6 +1,0 @@
-DYSTOPIAN WARS — PACK ANDROID PWA CORRIGÉ
-Déposer TOUS les fichiers et le dossier icons à la racine du dépôt GitHub Pages.
-Puis ouvrir https://lepierrik.github.io/dystopian-wars-app/ sur Chrome Android.
-Menu ⋮ > Installer l'application.
-Le site doit être servi en HTTPS. Après remplacement, actualiser le site et, si nécessaire,
-désinstaller l'ancienne application puis la réinstaller pour vider son ancien cache.
