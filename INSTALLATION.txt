@@ -1,1 +1,0 @@
-Pack PWA corrigé. Déposer index.html, manifest.webmanifest, sw.js et le dossier icons à la racine du dépôt GitHub Pages. Après publication, ouvrir le site en HTTPS. Si l'ancienne version reste en cache, dans Chrome : Paramètres > Paramètres des sites > Tous les sites > lepierrik.github.io > Effacer et réinitialiser, puis recharger.
